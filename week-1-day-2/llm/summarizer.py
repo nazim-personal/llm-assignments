@@ -20,7 +20,7 @@ def summarize_text(text):
             },
             {
                 "role": "user",
-                "content": f"Summarize the following content:\n\n{text}"
+                "content": f"Summarize the following content with bullet points:\n\n{text}"
             }
         ],
         temperature=0.3
